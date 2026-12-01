@@ -35,9 +35,16 @@ a{color:var(--acc)}
 .bar{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:14px}.bar b{width:44px}
 .bar i{display:block;height:20px;background:var(--acc);border-radius:6px;min-width:4px}
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:8px;text-align:left}
-ol.ref li{margin:10px 0;padding-left:6px;overflow-wrap:anywhere}
+ul.ref{list-style:none;padding:0}ul.ref li{margin:12px 0;padding-left:2em;text-indent:-2em;overflow-wrap:anywhere}
 .q p{margin:.4em 0}.fb{font-weight:600;margin-top:8px}
 .score{font-weight:700;font-size:1.1rem;margin:8px 0}
+.herogrid{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;align-items:center}
+.herogrid svg{width:100%;height:auto;max-width:320px;justify-self:center}
+@media(max-width:700px){.herogrid{grid-template-columns:1fr}.herogrid svg{max-width:240px}}
+.video{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000;margin:10px 0}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ex{display:flex;flex-direction:column;gap:6px}.ex .kind{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--acc2)}
+.ex a.btn{align-self:flex-start;margin-top:auto}
 </style>
 </head>
 <body>
@@ -47,19 +54,35 @@ ol.ref li{margin:10px 0;padding-left:6px;overflow-wrap:anywhere}
 <main>
 
 <section id="home">
-<div class="hero">
+<div class="hero herogrid">
+<div>
 <div class="tag">EME 2390 · Our Digital Lives · Tampa Bay</div>
 <h1>Real Voice, Fake Voice</h1>
 <p class="lede">How artificial intelligence is supercharging online scams, why Floridians are prime targets, and how a few simple habits can protect you and the people you love.</p>
 <p><b>Created by:</b> Journey Vidaurri · University of South Florida</p>
 <a class="btn" href="#facts">See the numbers</a> <a class="btn alt" href="#solutions">How to protect yourself</a>
 </div>
+<svg viewBox="0 0 240 260" role="img" aria-label="Illustration: a phone showing an incoming call from Mom, with a real sound wave and a fake one">
+<rect x="62" y="10" width="116" height="236" rx="22" fill="var(--card)" stroke="var(--ink)" stroke-width="4"/>
+<rect x="100" y="22" width="40" height="6" rx="3" fill="var(--line)"/>
+<circle cx="120" cy="78" r="26" fill="var(--soft)" stroke="var(--acc)" stroke-width="3"/>
+<circle cx="120" cy="71" r="9" fill="var(--acc)"/><path d="M103 94a17 13 0 0 1 34 0" fill="var(--acc)"/>
+<text x="120" y="126" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)" font-family="system-ui,sans-serif">“Mom”</text>
+<text x="120" y="143" text-anchor="middle" font-size="10" fill="var(--mute)" font-family="system-ui,sans-serif">incoming call…</text>
+<path d="M78 172 h10 l5 -10 l6 20 l6 -26 l6 32 l6 -22 l6 14 l6 -8 l5 0 h28" fill="none" stroke="var(--acc)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 202 h10 l5 -10 l6 20 l6 -26 l6 32 l6 -22 l6 14 l6 -8 l5 0 h28" fill="none" stroke="var(--acc2)" stroke-width="3" stroke-dasharray="4 3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="186" y="176" font-size="11" font-weight="700" fill="var(--acc)" font-family="system-ui,sans-serif">REAL</text>
+<text x="186" y="206" font-size="11" font-weight="700" fill="var(--acc2)" font-family="system-ui,sans-serif">FAKE?</text>
+<circle cx="96" cy="228" r="9" fill="var(--acc2)"/><circle cx="144" cy="228" r="9" fill="var(--acc)"/>
+<circle cx="200" cy="40" r="16" fill="var(--acc2)"/><text x="200" y="47" text-anchor="middle" font-size="20" font-weight="800" fill="#fff" font-family="system-ui,sans-serif">!</text>
+</svg>
+</div>
 <h2>Why this topic?</h2>
-<p>For years, scam emails gave themselves away with bad grammar and strange requests. Today, a scammer can clone a relative’s voice from a few seconds of social media audio, write flawless messages in any tone, and generate a convincing fake video. In 2025, the FBI’s annual cybercrime report included a dedicated section on AI for the first time in its roughly 25-year history (Federal Bureau of Investigation [FBI], 2026; The Register, 2026). Florida ranked third among states in reported losses, at about $1.6 billion (FBI, 2026).</p>
+<p>For years, scam emails gave themselves away with bad grammar and strange requests. Today, a scammer can clone a relative’s voice from short clips posted on social media, write flawless messages in any tone, and generate a convincing fake video. In 2025, the FBI tracked AI-related complaints in its annual cybercrime report for the first time (Federal Bureau of Investigation [FBI], 2026). Floridians reported about $1.6 billion in losses, one of the highest totals of any state (FBI, 2026). Here in Tampa Bay, a Dover woman lost $15,000 after scammers used what she believes was a clone of her daughter’s voice (Mesmer, 2025).</p>
 <div class="grid">
 <div class="card"><div class="big">$20.9B</div><p>reported lost to internet crime in 2025 (FBI, 2026)</p></div>
-<div class="card"><div class="big">$15.9B</div><p>reported lost to fraud in 2025, a record (PYMNTS, 2026)</p></div>
-<div class="card"><div class="big red">$1.6B</div><p>lost by Floridians in 2025, up from about $1B in 2024 (FBI, 2026)</p></div>
+<div class="card"><div class="big">$15.9B</div><p>reported lost to fraud in 2025, a record (Federal Trade Commission [FTC], 2026a)</p></div>
+<div class="card"><div class="big red">$1.6B</div><p>reported lost by Floridians to internet crime in 2025 (FBI, 2026)</p></div>
 </div>
 <p><b>Audience:</b> students, parents, and older adults across the Tampa Bay area, because anyone with a phone can be targeted.</p>
 </section>
@@ -70,15 +93,21 @@ ol.ref li{margin:10px 0;padding-left:6px;overflow-wrap:anywhere}
 <div class="slot"><b>Narrated presentation</b><br>Video coming soon.</div>
 
 <h2>1. Background</h2>
-<p>Online fraud is not new. Phishing, romance scams, and fake tech support have existed for decades. What changed is <b>cost and scale</b>. Generative AI lets criminals write persuasive scripts, translate them instantly, imitate a specific person’s voice, and create deepfake images and video. Authentication through familiarity (“that sounds like my son”) is now unreliable.</p>
+<p>Online fraud is not new. Phishing, romance scams, and fake tech support have existed for decades. What changed is <b>cost and scale</b>. Generative AI lets criminals write persuasive scripts, translate them instantly, imitate a specific person’s voice, and create deepfake images and video. Authentication through familiarity (“that sounds like my son”) is now unreliable. The FBI warns that criminals use AI-generated audio of a family member in an emergency to demand money, and recommends that families agree on a secret word (FBI, 2024).</p>
 <p>Common AI-assisted scam types include <b>“family in distress” voice-clone calls</b>, <b>deepfake celebrity or official endorsements</b> that push investments, <b>business email compromise</b> using AI-written messages, and <b>romance and confidence scams</b> that use synthetic profiles and photos.</p>
 
 <h2>2. Current evidence</h2>
 <div class="grid">
 <div class="card"><h3>FBI (IC3, 2025)</h3><p>1,008,597 complaints and $20.9 billion in losses, up from $16.6 billion in 2024. For the first time, an AI section: 22,364 complaints and about $893 million in losses. The FBI warns AI-generated content is getting harder to detect and easier to make (FBI, 2026).</p></div>
-<div class="card"><h3>FTC (2025)</h3><p>A record $15.9 billion in reported fraud losses, up from $12.5 billion in 2024 and nearly 430% above 2020 (PYMNTS, 2026). Imposter scams were the most-reported category ($3.5 billion), and investment scams account for about half of losses (Federal Trade Commission [FTC], 2026b).</p></div>
-<div class="card"><h3>Social media</h3><p>Nearly 30% of people who reported losing money said the scam began on social media. Reported losses from those scams reached $2.1 billion in 2025, about eight times the 2020 figure (FTC, 2026a).</p></div>
-<div class="card"><h3>Older adults</h3><p>Adults 60 and over reported $7.7 billion in losses to the FBI. The FTC estimates the true cost of fraud against older adults could be as high as $119.5 billion in 2025 (AARP, 2026).</p></div>
+<div class="card"><h3>FTC (2025)</h3><p>A record $15.9 billion in reported fraud losses, up from about $12.5 billion in 2024, with investment scams the costliest type (FTC, 2026a). Imposter scams were the most-reported category, with $3.5 billion lost (FTC, 2026c).</p></div>
+<div class="card"><h3>Social media</h3><p>Nearly 30% of people who reported losing money said the scam began on social media. Reported losses from those scams reached $2.1 billion in 2025, about eight times the 2020 figure (FTC, 2026b).</p></div>
+<div class="card"><h3>Older adults</h3><p>Adults 60 and over reported $7.7 billion in losses to the FBI, about 60% more than in 2024 (McMaster, 2026). The FTC estimates the true cost of fraud against older adults could be as high as $119.5 billion in 2025 (FTC, 2026d).</p></div>
+</div>
+<h3>What academic research shows</h3>
+<div class="grid">
+<div class="card"><p><b>Training barely helps.</b> In a study of 529 listeners, people spotted speech deepfakes only about 73% of the time, and training improved that only slightly (Mai et al., 2023).</p></div>
+<div class="card"><p><b>Clones pass as real people.</b> Listeners identified AI-generated voices only about 60% of the time, and usually accepted a clone as the same person as the real speaker (Barrington et al., 2025).</p></div>
+<div class="card"><p><b>Minutes of audio are enough.</b> Voice clones made with commercial software from about four minutes of recordings were judged human almost as often as real voices (Lavan et al., 2025).</p></div>
 </div>
 <p><b>Important caveat:</b> these are <i>reported</i> losses. Many victims never report, and many cannot tell AI was involved. The FBI notes only part of investment-scam losses are confirmed AI-assisted ($632 million of $8.6 billion), so the AI figure is probably an undercount (FBI, 2026).</p>
 
@@ -98,7 +127,7 @@ ol.ref li{margin:10px 0;padding-left:6px;overflow-wrap:anywhere}
 <div class="card"><h3>1. Personal habits</h3><ul>
 <li><b>Pause.</b> Urgency, secrecy, and fear are the scammer’s tools.</li>
 <li><b>Hang up and call back</b> using a number you already know.</li>
-<li><b>Family safe word:</b> pick one that is never posted online.</li>
+<li><b>Family safe word:</b> pick one that is never posted online, as the FBI recommends (FBI, 2024).</li>
 <li>Never pay with gift cards, wire transfers, crypto ATMs, or payment apps to someone who contacted you.</li></ul></div>
 <div class="card"><h3>2. Technology</h3><ul>
 <li>Turn on multi-factor authentication, ideally passkeys or an authenticator app.</li>
@@ -129,14 +158,36 @@ ol.ref li{margin:10px 0;padding-left:6px;overflow-wrap:anywhere}
 
 <section id="examples">
 <h2>Examples in the media</h2>
-<!-- TODO: Replace each box with a real example (YouTube embed, screenshot, or link) and credit the source and date.
-     Also: coverage has described a Florida woman who lost about $15,000 to a cloned voice imitating her daughter.
-     Find the original article, verify the details, and cite it directly before adding it. -->
+<p class="lede">AI scams show up in TV news, social media ads, and official government warnings. Here are four real examples.</p>
+<div class="card ex">
+<span class="kind">News video · Florida</span>
+<h3>AI voice-cloning scam targets Orlando woman with fake jailhouse emergency</h3>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/2w3rY1eQmhY" title="AI voice-cloning scam targets Orlando woman with fake jailhouse emergency" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p>A Central Florida TV news report about an Orlando woman targeted by a fake “jailhouse emergency” call that used AI voice cloning, one of the most common versions of this scam.</p>
+<p class="src">Source: WKMG News 6 ClickOrlando, YouTube, October 5, 2026 (WKMG News 6 ClickOrlando, 2026)</p>
+</div>
 <div class="grid">
-<div class="slot"><b>Voice-clone “family emergency” call</b><br><small>Coming soon</small></div>
-<div class="slot"><b>Deepfake celebrity investment ad</b><br><small>Coming soon</small></div>
-<div class="slot"><b>Official FBI or FTC warning</b><br><small>Coming soon</small></div>
-<div class="slot"><b>Tampa Bay news story</b><br><small>Coming soon</small></div>
+<div class="card ex">
+<span class="kind">Local news · Tampa Bay</span>
+<h3>Dover woman loses $15K to a cloned voice</h3>
+<p>Sharon Brightwell of Dover, in Hillsborough County, got a call from what sounded like her daughter crying after a car crash. A man posing as a public defender then demanded $15,000 in bail. Her real daughter was safe at work. Hillsborough County detectives said cases like this are hard to trace.</p>
+<p class="src">Source: FOX 13 Tampa Bay, July 17, 2025 (Mesmer, 2025)</p>
+<a class="btn" href="https://www.fox13news.com/news/dover-woman-loses-15k-after-scammers-used-artificial-intelligence-impersonate-daughter" target="_blank" rel="noopener">Read the story</a>
+</div>
+<div class="card ex">
+<span class="kind">Deepfake ads · Social media</span>
+<h3>Fake Elon Musk videos selling bogus investments</h3>
+<p>Scammers run AI-made video ads of Elon Musk promising fast investment returns or pitching health products. AARP reports he is the second most-impersonated celebrity, after MrBeast.</p>
+<p class="src">Source: AARP, updated September 11, 2026 (Ianzito, 2026)</p>
+<a class="btn" href="https://www.aarp.org/money/scams-fraud/elon-musk-scams/" target="_blank" rel="noopener">Read the article</a>
+</div>
+<div class="card ex">
+<span class="kind">Official warning · FBI</span>
+<h3>Criminals use generative AI to facilitate financial fraud</h3>
+<p>An FBI public service announcement explaining how criminals use AI-written text, fake images, cloned voices, and deepfake video, with tips such as creating a secret family word and hanging up to call back.</p>
+<p class="src">Source: FBI Internet Crime Complaint Center, Alert I-120324-PSA, December 3, 2024 (FBI, 2024)</p>
+<a class="btn" href="https://www.ic3.gov/PSA/2024/PSA241203" target="_blank" rel="noopener">Read the alert</a>
+</div>
 </div>
 </section>
 
@@ -145,17 +196,13 @@ ol.ref li{margin:10px 0;padding-left:6px;overflow-wrap:anywhere}
 <div class="grid">
 <div class="card"><div class="big">22,364</div><p>AI-related complaints to the FBI in 2025 (FBI, 2026)</p></div>
 <div class="card"><div class="big">$893M</div><p>reported losses tied to those complaints (FBI, 2026)</p></div>
-<div class="card"><div class="big">~30%</div><p>of reported-loss victims said the scam began on social media (FTC, 2026a)</p></div>
+<div class="card"><div class="big">~30%</div><p>of reported-loss victims said the scam began on social media (FTC, 2026b)</p></div>
 <div class="card"><div class="big">$11.4B</div><p>lost in cryptocurrency-related complaints (FBI, 2026)</p></div>
 </div>
-<div class="card"><h3>Social media scam losses by year (reported)</h3>
-<div class="bar"><b>2020</b><i style="width:12%"></i>$261M</div>
-<div class="bar"><b>2021</b><i style="width:38%"></i>$789M</div>
-<div class="bar"><b>2022</b><i style="width:57%"></i>$1.2B</div>
-<div class="bar"><b>2023</b><i style="width:71%"></i>$1.5B</div>
-<div class="bar"><b>2024</b><i style="width:90%"></i>$1.9B</div>
-<div class="bar"><b>2025</b><i style="width:100%"></i>$2.1B</div>
-<p class="src">Source: FTC (2026a)</p></div>
+<div class="card"><h3>Reported losses to scams that started on social media</h3>
+<div class="bar"><b>2020</b><i style="width:12.5%"></i>about $0.26B</div>
+<div class="bar"><b>2025</b><i style="width:100%"></i>$2.1B, about 8× higher</div>
+<p class="src">Source: FTC (2026b). The 2020 bar is one-eighth of the 2025 total, as the FTC describes.</p></div>
 
 <h2>Test yourself: scam or legit?</h2>
 <p>Read each situation and decide. Then check the explanation.</p>
@@ -179,16 +226,22 @@ ol.ref li{margin:10px 0;padding-left:6px;overflow-wrap:anywhere}
 
 <section id="references">
 <h2>References</h2>
-<!-- TODO: Verify every URL and date, and add 2 to 3 peer-reviewed articles (APA 7th, in alphabetical order). -->
-<ol class="ref">
-<li>AARP. (2026). <i>New FBI report: $20.9 billion lost to internet crimes in 2025, older adults hit hardest.</i> <a href="https://www.aarp.org/money/scams-fraud/fbi-ftc-report-2025-losses.html" target="_blank" rel="noopener">https://www.aarp.org/money/scams-fraud/fbi-ftc-report-2025-losses.html</a></li>
-<li>Federal Bureau of Investigation, Internet Crime Complaint Center. (2026). <i>Internet crime report 2025.</i> <a href="https://www.ic3.gov" target="_blank" rel="noopener">https://www.ic3.gov</a></li>
-<li>Federal Trade Commission. (2026a, April). <i>New FTC data show people have lost billions to social media scams.</i> <a href="https://www.ftc.gov/news-events/news/press-releases/2026/04/new-ftc-data-show-people-have-lost-billions-social-media-scams" target="_blank" rel="noopener">https://www.ftc.gov/news-events/news/press-releases/2026/04/new-ftc-data-show-people-have-lost-billions-social-media-scams</a></li>
-<li>Federal Trade Commission. (2026b, June). <i>FTC data show people reported losing $3.5 billion to imposter scams in 2025.</i> <a href="https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025" target="_blank" rel="noopener">https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025</a></li>
-<li>MeriTalk. (2026). <i>FBI reports surge in government impersonation scams, $798M in losses.</i> <a href="https://www.meritalk.com/articles/fbi-reports-surge-in-government-impersonation-scams-798m-in-losses/" target="_blank" rel="noopener">https://www.meritalk.com/articles/fbi-reports-surge-in-government-impersonation-scams-798m-in-losses/</a></li>
-<li>PYMNTS. (2026). <i>Consumer fraud losses quintupled since 2020, FTC says.</i> <a href="https://www.pymnts.com/fraud-prevention/2026/consumer-fraud-losses-quintupled-since-2020-ftc-says/" target="_blank" rel="noopener">https://www.pymnts.com/fraud-prevention/2026/consumer-fraud-losses-quintupled-since-2020-ftc-says/</a></li>
-<li>The Register. (2026, April 7). <i>US cybercrime losses pass $20B for first time as AI boosts online fraud.</i> <a href="https://www.theregister.com/2026/04/07/cybercrime_losses_reach_alltime_high/" target="_blank" rel="noopener">https://www.theregister.com/2026/04/07/cybercrime_losses_reach_alltime_high/</a></li>
-</ol>
+<!-- APA 7th edition, alphabetical. Add any sources used in the slides, video, or infographic here too. -->
+<ul class="ref">
+<li>Barrington, S., Cooper, E. A., &amp; Farid, H. (2025). People are poorly equipped to detect AI-powered voice clones. <i>Scientific Reports, 15</i>, Article 11004. <a href="https://doi.org/10.1038/s41598-025-94170-3" target="_blank" rel="noopener">https://doi.org/10.1038/s41598-025-94170-3</a></li>
+<li>Federal Bureau of Investigation. (2024, December 3). <i>Criminals use generative artificial intelligence to facilitate financial fraud</i> (Alert No. I-120324-PSA). Internet Crime Complaint Center. <a href="https://www.ic3.gov/PSA/2024/PSA241203" target="_blank" rel="noopener">https://www.ic3.gov/PSA/2024/PSA241203</a></li>
+<li>Federal Bureau of Investigation. (2026). <i>Internet crime report 2025</i>. Internet Crime Complaint Center. <a href="https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf" target="_blank" rel="noopener">https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf</a></li>
+<li>Federal Trade Commission. (2026a, March). <i>FTC testifies before the Joint Economic Committee on agency’s efforts to combat fraud</i> [Press release]. <a href="https://www.ftc.gov/news-events/news/press-releases/2026/03/ftc-testifies-joint-economic-committee-agencys-efforts-combat-fraud" target="_blank" rel="noopener">https://www.ftc.gov/news-events/news/press-releases/2026/03/ftc-testifies-joint-economic-committee-agencys-efforts-combat-fraud</a></li>
+<li>Federal Trade Commission. (2026b, April). <i>New FTC data show people have lost billions to social media scams</i> [Press release]. <a href="https://www.ftc.gov/news-events/news/press-releases/2026/04/new-ftc-data-show-people-have-lost-billions-social-media-scams" target="_blank" rel="noopener">https://www.ftc.gov/news-events/news/press-releases/2026/04/new-ftc-data-show-people-have-lost-billions-social-media-scams</a></li>
+<li>Federal Trade Commission. (2026c, June). <i>FTC data show people reported losing $3.5 billion to imposter scams in 2025</i> [Press release]. <a href="https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025" target="_blank" rel="noopener">https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025</a></li>
+<li>Federal Trade Commission. (2026d, October). <i>FTC issues annual report to Congress on agency’s actions to protect older adults</i> [Press release]. <a href="https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-issues-annual-report-congress-agencys-actions-protect-older-adults" target="_blank" rel="noopener">https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-issues-annual-report-congress-agencys-actions-protect-older-adults</a></li>
+<li>Ianzito, C. (2026, September 11). <i>Criminals are using Elon Musk’s image to promote bogus investments, fake products</i>. AARP. <a href="https://www.aarp.org/money/scams-fraud/elon-musk-scams/" target="_blank" rel="noopener">https://www.aarp.org/money/scams-fraud/elon-musk-scams/</a></li>
+<li>Lavan, N., Irvine, M., Rosi, V., &amp; McGettigan, C. (2025). Voice clones sound realistic but not (yet) hyperrealistic. <i>PLOS ONE, 20</i>(9), Article e0332692. <a href="https://doi.org/10.1371/journal.pone.0332692" target="_blank" rel="noopener">https://doi.org/10.1371/journal.pone.0332692</a></li>
+<li>Mai, K. T., Bray, S., Davies, T., &amp; Griffin, L. D. (2023). Warning: Humans cannot reliably detect speech deepfakes. <i>PLOS ONE, 18</i>(8), Article e0285333. <a href="https://doi.org/10.1371/journal.pone.0285333" target="_blank" rel="noopener">https://doi.org/10.1371/journal.pone.0285333</a></li>
+<li>McMaster, J. (2026, April 16). <i>New FBI report: $20.9 billion lost to internet crimes in 2025, older adults hit hardest</i>. AARP. <a href="https://www.aarp.org/money/scams-fraud/fbi-ftc-report-2025-losses/" target="_blank" rel="noopener">https://www.aarp.org/money/scams-fraud/fbi-ftc-report-2025-losses/</a></li>
+<li>Mesmer, A. (2025, July 17). <i>Dover woman loses $15K after scammers used artificial intelligence to impersonate daughter</i>. FOX 13 Tampa Bay. <a href="https://www.fox13news.com/news/dover-woman-loses-15k-after-scammers-used-artificial-intelligence-impersonate-daughter" target="_blank" rel="noopener">https://www.fox13news.com/news/dover-woman-loses-15k-after-scammers-used-artificial-intelligence-impersonate-daughter</a></li>
+<li>WKMG News 6 ClickOrlando. (2026, October 5). <i>AI voice-cloning scam targets Orlando woman with fake jailhouse emergency</i> [Video]. YouTube. <a href="https://www.youtube.com/watch?v=2w3rY1eQmhY" target="_blank" rel="noopener">https://www.youtube.com/watch?v=2w3rY1eQmhY</a></li>
+</ul>
 </section>
 
 </main>
