@@ -33,10 +33,12 @@ a{color:var(--acc)}
 .btn:disabled{opacity:.45;cursor:default}
 .slot{border:2px dashed var(--line);border-radius:16px;padding:28px;text-align:center;color:var(--mute);background:var(--card)}
 .bar{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:14px}.bar b{width:44px}
+.bar .track{flex:1}.bar .lab{width:150px;flex:none}
 .bar i{display:block;height:20px;background:var(--acc);border-radius:6px;min-width:4px}
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:8px;text-align:left}
 ul.ref{list-style:none;padding:0}ul.ref li{margin:12px 0;padding-left:2em;text-indent:-2em;overflow-wrap:anywhere}
 .q p{margin:.4em 0}.fb{font-weight:600;margin-top:8px}
+.infog{text-align:center}.infog img{width:100%;max-width:460px;height:auto;border-radius:12px}
 .score{font-weight:700;font-size:1.1rem;margin:8px 0}
 .herogrid{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;align-items:center}
 .herogrid svg{width:100%;height:auto;max-width:320px;justify-self:center}
@@ -200,15 +202,17 @@ ul.ref{list-style:none;padding:0}ul.ref li{margin:12px 0;padding-left:2em;text-i
 <div class="card"><div class="big">$11.4B</div><p>lost in cryptocurrency-related complaints (FBI, 2026)</p></div>
 </div>
 <div class="card"><h3>Reported losses to scams that started on social media</h3>
-<div class="bar"><b>2020</b><i style="width:12.5%"></i>about $0.26B</div>
-<div class="bar"><b>2025</b><i style="width:100%"></i>$2.1B, about 8× higher</div>
+<div class="bar"><b>2020</b><span class="track"><i style="width:12.5%"></i></span><span class="lab">about $0.26B</span></div>
+<div class="bar"><b>2025</b><span class="track"><i style="width:100%"></i></span><span class="lab">$2.1B, about 8× higher</span></div>
 <p class="src">Source: FTC (2026b). The 2020 bar is one-eighth of the 2025 total, as the FTC describes.</p></div>
 
+<h2>AI scams by the numbers</h2>
+<div class="card infog"><a href="infographic.png" target="_blank" rel="noopener"><img src="infographic.png" width="1152" height="2592" loading="lazy" alt="Infographic: Real Voice, Fake Voice, AI scams by the numbers. 2025 losses: $20.9 billion to internet crime (FBI), $15.9 billion to fraud (FTC), $1.6 billion by Floridians (FBI). 22,364 AI-related complaints with $893 million lost (FBI). Nearly 30% of scams that cost people money started on social media, $2.1 billion lost, about 8 times 2020 (FTC). People spot speech deepfakes only about 73% of the time (Mai et al., 2023) and identify AI voices only about 60% of the time (Barrington et al., 2025). Protect yourself: pause, hang up and call back, use a family safe word, never pay with gift cards, wire transfers or crypto."></a>
+<p class="src">Infographic made in Canva by Journey Vidaurri. Click to open full size.</p></div>
 <h2>Test yourself: scam or legit?</h2>
 <p>Read each situation and decide. Then check the explanation.</p>
 <div class="score" id="score"></div>
 <div class="grid" id="quiz"></div>
-<!-- TODO (optional): add a Canva infographic or short video here for the "creative technology" criterion. -->
 </section>
 
 <section id="reflection">
