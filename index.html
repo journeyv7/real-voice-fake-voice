@@ -44,7 +44,7 @@ ul.ref{list-style:none;padding:0}ul.ref li{margin:12px 0;padding-left:2em;text-i
 .herogrid svg{width:100%;height:auto;max-width:320px;justify-self:center}
 @media(max-width:700px){.herogrid{grid-template-columns:1fr}.herogrid svg{max-width:240px}}
 .video{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000;margin:10px 0}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video iframe,.video video{position:absolute;inset:0;width:100%;height:100%;border:0}
 .ex{display:flex;flex-direction:column;gap:6px}.ex .kind{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--acc2)}
 .ex a.btn{align-self:flex-start;margin-top:auto}
 </style>
@@ -91,8 +91,8 @@ ul.ref{list-style:none;padding:0}ul.ref li{margin:12px 0;padding-left:2em;text-i
 
 <section id="research">
 <h2>Research</h2>
-<!-- TODO: Record the slides in Screencast-O-Matic, upload to YouTube, and replace this box with the YouTube embed code. Use the three sections below as the slide outline. -->
-<div class="slot"><b>Narrated presentation</b><br>Video coming soon.</div>
+<h3>Narrated presentation</h3>
+<div class="video"><video controls playsinline preload="metadata" poster="research-poster.jpg" title="Real Voice, Fake Voice: narrated research presentation by Journey Vidaurri"><source src="research-presentation.mp4" type="video/mp4">Your browser can’t play this video. <a href="research-presentation.mp4">Download the presentation (MP4)</a>.</video></div>
 
 <h2>1. Background</h2>
 <p>Online fraud is not new. Phishing, romance scams, and fake tech support have existed for decades. What changed is <b>cost and scale</b>. Generative AI lets criminals write persuasive scripts, translate them instantly, imitate a specific person’s voice, and create deepfake images and video. Authentication through familiarity (“that sounds like my son”) is now unreliable. The FBI warns that criminals use AI-generated audio of a family member in an emergency to demand money, and recommends that families agree on a secret word (FBI, 2024).</p>
